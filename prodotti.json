@@ -1,0 +1,27 @@
+[
+    {
+        "nome": "Smartphone Galaxy S24",
+        "categoria": "Elettronica",
+        "prezzo": 899.99
+    },
+    {
+        "nome": "Laptop MacBook Air M3",
+        "categoria": "Informatica",
+        "prezzo": 1299.00
+    },
+    {
+        "nome": "Cuffie Wireless Noise Cancelling",
+        "categoria": "Audio",
+        "prezzo": 249.50
+    },
+    {
+        "nome": "Macchina da Caffè Espresso",
+        "categoria": "Elettrodomestici",
+        "prezzo": 149.90
+    },
+    {
+        "nome": "Zaino Ergonomico Porta PC",
+        "categoria": "Accessori",
+        "prezzo": 59.99
+    }
+]
